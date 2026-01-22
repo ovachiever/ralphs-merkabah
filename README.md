@@ -170,10 +170,6 @@ In Ezekiel's vision, the **Merkabah** is the divine chariot carried by the **Oph
 
 Ralph's Merkabah runs wheels within wheels: the hub orchestrates workers, each worker runs its own loop, fresh context at every level.
 
-## Related
-
-- [Ralph Wiggum](https://github.com/ovachiever/ralph-wiggum) — The original single-loop pattern
-- [TORUS](https://github.com/ovachiever/torus) — The minimal Rust loop harness
 
 ## License
 
