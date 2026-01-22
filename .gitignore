@@ -1,0 +1,16 @@
+# Build artifacts
+/target
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Merkabah runtime (worker clones)
+.merkabah/workers/

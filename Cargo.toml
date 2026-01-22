@@ -1,0 +1,19 @@
+[package]
+name = "merkabah"
+version = "0.1.0"
+edition = "2021"
+description = "Ralph's Merkabah - Parallel task execution with wheels within wheels"
+license = "MIT"
+repository = "https://github.com/ovachiever/ralphs-merkabah"
+keywords = ["automation", "parallel", "tasks", "ai", "agents"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "merkabah"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = "0.4"
